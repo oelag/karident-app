@@ -10,3 +10,5 @@ build/
 *.orig.*
 web-build/
 AppData/
+.env
+src/config/keys.ts
