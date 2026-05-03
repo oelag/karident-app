@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "KariDent",
+    "slug": "karident",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#030d1a"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#030d1a"
+      },
+      "package": "com.karident.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "KariDent necesita tu ubicación para encontrar consultorios dentales cercanos."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3a5a95c3-c7ab-4664-af60-28d26e7ae485"
+      }
+    }
+  }
+}
